@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Scrub | Sun. Salt. Scrub.</title>
+    <link rel="stylesheet" href="ivystyle.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@404&family=Pacifico&family=Montserrat:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="https://example.com/favicon.png" type="image/png">
+</head>
+
+<body>
+    <header class="hero">
+        <header class="hero">
+            <div class="palm-tree-bg"></div>
+            <div class="hero-content">
+            </div>
+        </header>
+        <div class="hero-content">
+            <h1 class="logo-main">CAFÉ SCRUB</h1>
+            <p class="tagline">Sun. Salt. Scrub.</p>
+            <p class="intro-text">A boho-beachy, luxury scrub experience inspired by Hawaii and created by Ivy, a
+                9-year-old visionary.</p>
+            <a href="#booking" class="btn">Book Your Experience</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="our-story" class="section story-bg">
+            <div class="container">
+                <div class="story-content">
+                    <h2 class="section-title">Our Story: Inspired by Ivy</h2>
+                    <p>Cafe Scrub began with a simple, yet profound dream in the heart of 9-year-old Ivy. Enchanted by
+                        the serene beauty of Hawaii and the simple joy of creating something beautiful with her hands,
+                        Ivy envisioned a place where self-care could be a shared, comforting experience. More than just
+                        skincare, she dreamed of bringing people together.</p>
+                    <p>What started as a childhood fascination quickly blossomed into a mother-daughter endeavor, fueled
+                        by Ivy's desire for connection. Cafe Scrub is a testament to her vision: transforming everyday
+                        rituals into heartfelt moments. It's about slowing down, creating, and connecting – whether it’s
+                        for a joyful birthday, a heartwarming baby shower, or simply a comforting gathering of friends.
+                    </p>
+                    <p>Every scrub crafted at Cafe Scrub carries Ivy’s spirit of warmth, creativity, and the belief that
+                        the purest joys are those we share.</p>
+                </div>
+                <div class="story-image">
+
+                </div>
+            </div>
+        </section>
+
+        <section id="what-we-offer" class="section offer-bg">
+            <div class="container">
+                <h2 class="section-title">The Cafe Scrub Experience</h2>
+                <div class="offer-grid">
+                    <div class="offer-item">
+
+                        <h3>Mobile Scrub Cart</h3>
+                        <p>Our beautifully designed, boho-luxe mobile cart comes directly to your event, turning any
+                            space into a personalized skincare haven.</p>
+                    </div>
+                    <div class="offer-item">
+
+                        <h3>Craft Your Own Scrub</h3>
+                        <p>Guests embark on a sensory journey, choosing their favorite scents, textures, and colors to
+                            create a truly unique, custom scrub.</p>
+                    </div>
+                    <div class="offer-item">
+                        <h3>Interactive & Engaging</h3>
+                        <p>More than just a favor, it's a comforting, educational, and fun 1:1 experience focused on
+                            skin health and joyful creation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="perfect-for" class="section events-bg">
+            <div class="container">
+                <h2 class="section-title">Perfect For Your Special Gatherings</h2>
+                <div class="events-list">
+                    <ul>
+                        <li><span class="icon">🌸</span> Bridal Showers & Bachelorette Parties</li>
+                        <li><span class="icon">🎂</span> Girls' Birthdays & Milestone Celebrations</li>
+                        <li><span class="icon">✨</span> Luxury Gatherings & Upscale Events</li>
+                        <li><span class="icon">🎁</span> Unique Party Favors & Heartfelt Gifting</li>
+                        <li><span class="icon">🧘‍♀️</span> Wellness Retreats & Self-Care Workshops</li>
+                    </ul>
+                </div>
+                <p class="cta-events">Elevate your next event with a memorable, personalized experience guests will
+                    cherish and take home!</p>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-bg">
+            <div class="container">
+                <h2 class="section-title">Let's Create Magic Together</h2>
+                <p>Ready to bring the Sun. Salt. Scrub. experience to your next event? We'd love to hear from you!</p>
+                <form action="#" method="POST" class="contact-form">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <input type="tel" name="phone" placeholder="Your Phone (Optional)">
+                    <textarea name="message" placeholder="Tell us about your event and how we can help!" rows="5"
+                        required></textarea>
+                    <button type="submit" class="btn">Send Inquiry</button>
+                </form>
+                <div class="social-media">
+                    <p>Connect with us:</p>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Cafe Scrub. All rights reserved. | Inspired by Ivy.</p>
+        </div>
+    </footer>
+
+    <section id="booking" class="booking-popup">
+        <div class="booking-content">
+            <h3>Book Your Cafe Scrub Experience</h3>
+            <p>Ready to sprinkle some joy and relaxation at your event? Fill out our booking request form!</p>
+            <a href="#contact" class="btn close-btn">Contact Us to Book</a>
+            <button class="close-popup"
+                onclick="document.getElementById('booking').style.display='none'">&times;</button>
+        </div>
+    </section>
+
+    <script>
+        // Simple script to toggle booking popup (for demonstration)
+        document.querySelector('.hero .btn').addEventListener('click', function (e) {
+            e.preventDefault();
+            document.getElementById('booking').style.display = 'flex';
+        });
+        document.querySelector('.booking-popup .close-btn').addEventListener('click', function (e) {
+            e.preventDefault();
+            document.getElementById('booking').style.display = 'none';
+        });
+    </script>
+</body>
+
+</html>
